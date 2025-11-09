@@ -1,0 +1,571 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="icono-7-nitrogeno" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-7-nitrogeno.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-60-neodimio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-60-neodimio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="CLAN UZUMAKI" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\CLAN UZUMAKI.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-18-argón" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-18-argón.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-106-seaborgio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-106-seaborgio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-74-wolframio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-74-wolframio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-116-livermorio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-116-livermorio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-12-magnesio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-12-magnesio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-93-neptunio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-93-neptunio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-117-teneso" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-117-teneso.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-112-copernicio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-112-copernicio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-46-paladio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-46-paladio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-91-protactinio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-91-protactinio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="botonCerrar-LightSkyBlue" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\botonCerrar-LightSkyBlue.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-5-boro" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-5-boro.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-109-meitnerio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-109-meitnerio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-89-actinio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-89-actinio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-90-torio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-90-torio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-114-flerovio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-114-flerovio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-63-europio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-63-europio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-56-bario" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-56-bario.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="botonMinimizar" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\botonMinimizar.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-11-sodio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-11-sodio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-87-francio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-87-francio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-14-silicio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-14-silicio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-76-osmio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-76-osmio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-98-californio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-98-californio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-29-cobre" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-29-cobre.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-97-berkelio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-97-berkelio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-15-fosforo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-15-fosforo.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-96-curio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-96-curio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-28-niquel" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-28-niquel.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-105-dubnio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-105-dubnio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-55-cesio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-55-cesio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-24-cromo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-24-cromo.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="botonCerrar-DarkMagenta" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\botonCerrar-DarkMagenta.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-32-germanio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-32-germanio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="botonRestaurar" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\botonRestaurar.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-53-yodo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-53-yodo.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-33-arsenico" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-33-arsenico.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-34-selenio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-34-selenio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-26-hierro" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-26-hierro.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-36-kriptón" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-36-kriptón.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-2-helio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-2-helio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-84-polonio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-84-polonio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="botonCerrar-LightSeaGreen" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\botonCerrar-LightSeaGreen.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-48-cadmio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-48-cadmio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-110-darsmtadtio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-110-darsmtadtio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-3-litio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-3-litio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-75-renio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-75-renio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-85-astato" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-85-astato.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-43-tecnecio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-43-tecnecio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-78-platino" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-78-platino.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="SHUKAKU" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\SHUKAKU.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-88-radio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-88-radio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-20-calcio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-20-calcio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="botonCerrar-OrangeRed" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\botonCerrar-OrangeRed.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-8-oxigeno" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-8-oxigeno.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-115-moscovio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-115-moscovio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-108-hassio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-108-hassio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-23-vanadio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-23-vanadio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-31-galio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-31-galio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-35-bromo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-35-bromo.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-61-prometio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-61-prometio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-16-azufre" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-16-azufre.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Sutodi Logo v2-1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Sutodi Logo v2-1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-102-nobelio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-102-nobelio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-49-indio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-49-indio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-41-niobio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-41-niobio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-51-antimonio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-51-antimonio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="botonCerrar-Firebrick" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\botonCerrar-Firebrick.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="botonRestaurar-chocolate" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\botonRestaurar-chocolate.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="botonCerrar-Gold" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\botonCerrar-Gold.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="botonCerrar-chocolate" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\botonCerrar-chocolate.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-94-plutonio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-94-plutonio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-37-rubidio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-37-rubidio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-21-escandio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-21-escandio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-82-plomo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-82-plomo.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-101-mendelevio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-101-mendelevio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Captura de pantalla 2023-03-09 141839" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Captura de pantalla 2023-03-09 141839.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="CLAN UCHIHA" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\CLAN UCHIHA.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-69-tulio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-69-tulio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-103-laurencio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-103-laurencio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-42-molibdeno" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-42-molibdeno.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-77-iridio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-77-iridio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-44-rutenio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-44-rutenio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Sutodi Logo v2-11" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Sutodi Logo v2-11.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-100-fermio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-100-fermio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-1-hidrogeno" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-1-hidrogeno.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-47-plata" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-47-plata.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-54-xenón" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-54-xenón.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-30-zinc" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-30-zinc.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-70-iterbio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-70-iterbio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-73-tantalio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-73-tantalio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-58-cerio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-58-cerio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-27-cobalto" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-27-cobalto.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pexels-photo-2486168" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\pexels-photo-2486168.jpeg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-45-rodhio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-45-rodhio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-67-holmio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-67-holmio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="botonMaximizar-chocolate" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\botonMaximizar-chocolate.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-13-aluminio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-13-aluminio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-64-gadolinio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-64-gadolinio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-10-neón" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-10-neón.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-111-roentgenio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-111-roentgenio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-39-itrio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-39-itrio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="KURAMA" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\KURAMA.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-92-uranio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-92-uranio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-79-oro" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-79-oro.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="botonCerrar-Lime" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\botonCerrar-Lime.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-38-estroncio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-38-estroncio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-81-talio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-81-talio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-57-lantano" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-57-lantano.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-25-manganeso" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-25-manganeso.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-80-mercurio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-80-mercurio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="botonCerrar-Green" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\botonCerrar-Green.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-99-einstenio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-99-einstenio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-17-cloro" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-17-cloro.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-72-hafnio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-72-hafnio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-68-erbio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-68-erbio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="botonMinimizar-chocolate" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\botonMinimizar-chocolate.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-71-lutecio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-71-lutecio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-95-americio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-95-americio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-40-zirconio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-40-zirconio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-37-rubidio1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-37-rubidio1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-22-titanio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-22-titanio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-4-berilio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-4-berilio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-113-nihonio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-113-nihonio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-62-samario" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-62-samario.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="botonCerrar-Blue" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\botonCerrar-Blue.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-50-estaño" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-50-estaño.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-104-rutherfordio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-104-rutherfordio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-107-bohrio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-107-bohrio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="botonCerrar" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\botonCerrar.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="botonCerrar-ActiveCaption" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\botonCerrar-ActiveCaption.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-65-terbio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-65-terbio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Sutodi Logo v2-1-dark" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Sutodi Logo v2-1-dark.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-19-potasio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-19-potasio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="botonMaximizar" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\botonMaximizar.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-6-carbono" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-6-carbono.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-59-praseodimio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-59-praseodimio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-66-disprosio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-66-disprosio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-86-radón" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-86-radón.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-52-telurio" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-52-telurio.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-9-fluor" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-9-fluor.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-83-bismuto" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-83-bismuto.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icono-118-oganesón" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icono-118-oganesón.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Sutodi_Logo_v2_1_1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Sutodi-Logo-v2-1-1.ico;System.Drawing.Icon, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="png_transparent_computer_icons_symbol_cut_copy_and_paste_symbol_miscellaneous_text_multiple_thumbnail" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\png-transparent-computer-icons-symbol-cut-copy-and-paste-symbol-miscellaneous-text-multiple-thumbnail.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="png_transparent_cut_copy_and_paste_copying_computer_icons_clipboard_cut_angle_window_clipboard" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\png-transparent-cut-copy-and-paste-copying-computer-icons-clipboard-cut-angle-window-clipboard.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_84340" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\84340.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+</root>

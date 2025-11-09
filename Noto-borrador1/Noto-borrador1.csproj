@@ -1,0 +1,1688 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{EC47716D-3383-440C-AC9C-31E291376CA0}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Noto_borrador1</RootNamespace>
+    <AssemblyName>Noto-borrador1</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Actinio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Actinio.Designer.cs">
+      <DependentUpon>Actinio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="agenda2DataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>agenda2DataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="AgendaDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>AgendaDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Aluminio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Aluminio.Designer.cs">
+      <DependentUpon>Aluminio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Americio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Americio.Designer.cs">
+      <DependentUpon>Americio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Antimonio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Antimonio.Designer.cs">
+      <DependentUpon>Antimonio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Argón.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Argón.Designer.cs">
+      <DependentUpon>Argón.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Arsénico.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Arsénico.Designer.cs">
+      <DependentUpon>Arsénico.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Astato.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Astato.Designer.cs">
+      <DependentUpon>Astato.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Azufre.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Azufre.Designer.cs">
+      <DependentUpon>Azufre.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Bario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Bario.Designer.cs">
+      <DependentUpon>Bario.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Berilio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Berilio.Designer.cs">
+      <DependentUpon>Berilio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Berkelio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Berkelio.Designer.cs">
+      <DependentUpon>Berkelio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Bismuto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Bismuto.Designer.cs">
+      <DependentUpon>Bismuto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Bohrio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Bohrio.Designer.cs">
+      <DependentUpon>Bohrio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Boro.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Boro.Designer.cs">
+      <DependentUpon>Boro.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Bromo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Bromo.Designer.cs">
+      <DependentUpon>Bromo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cadmio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cadmio.Designer.cs">
+      <DependentUpon>Cadmio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Calcio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Calcio.Designer.cs">
+      <DependentUpon>Calcio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Calculadora.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Calculadora.Designer.cs">
+      <DependentUpon>Calculadora.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Californio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Californio.Designer.cs">
+      <DependentUpon>Californio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Carbono.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Carbono.Designer.cs">
+      <DependentUpon>Carbono.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cerio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cerio.Designer.cs">
+      <DependentUpon>Cerio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cesio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cesio.Designer.cs">
+      <DependentUpon>Cesio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cloro.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cloro.Designer.cs">
+      <DependentUpon>Cloro.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cobalto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cobalto.Designer.cs">
+      <DependentUpon>Cobalto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cobre.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cobre.Designer.cs">
+      <DependentUpon>Cobre.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Copernicio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Copernicio.Designer.cs">
+      <DependentUpon>Copernicio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Creditos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Creditos.Designer.cs">
+      <DependentUpon>Creditos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cromo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cromo.Designer.cs">
+      <DependentUpon>Cromo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Curio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Curio.Designer.cs">
+      <DependentUpon>Curio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Damstadtio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Damstadtio.Designer.cs">
+      <DependentUpon>Damstadtio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Disprosio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Disprosio.Designer.cs">
+      <DependentUpon>Disprosio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dubnio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dubnio.Designer.cs">
+      <DependentUpon>Dubnio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Editor_De_Texto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Editor_De_Texto.Designer.cs">
+      <DependentUpon>Editor_De_Texto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Einstenio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Einstenio.Designer.cs">
+      <DependentUpon>Einstenio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Erbio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Erbio.Designer.cs">
+      <DependentUpon>Erbio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Escandio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Escandio.Designer.cs">
+      <DependentUpon>Escandio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Estaño.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Estaño.Designer.cs">
+      <DependentUpon>Estaño.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Estroncio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Estroncio.Designer.cs">
+      <DependentUpon>Estroncio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Europio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Europio.Designer.cs">
+      <DependentUpon>Europio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Fermio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Fermio.Designer.cs">
+      <DependentUpon>Fermio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Flerovio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Flerovio.Designer.cs">
+      <DependentUpon>Flerovio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Flúor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Flúor.Designer.cs">
+      <DependentUpon>Flúor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Fosforo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Fosforo.Designer.cs">
+      <DependentUpon>Fosforo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Francio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Francio.Designer.cs">
+      <DependentUpon>Francio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Gadolinio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Gadolinio.Designer.cs">
+      <DependentUpon>Gadolinio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Galio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Galio.Designer.cs">
+      <DependentUpon>Galio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Germanio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Germanio.Designer.cs">
+      <DependentUpon>Germanio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Hafnio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Hafnio.Designer.cs">
+      <DependentUpon>Hafnio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Hassio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Hassio.Designer.cs">
+      <DependentUpon>Hassio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Helio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Helio.Designer.cs">
+      <DependentUpon>Helio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Hidrogeno.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Hidrogeno.Designer.cs">
+      <DependentUpon>Hidrogeno.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Hierro.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Hierro.Designer.cs">
+      <DependentUpon>Hierro.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Holmio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Holmio.Designer.cs">
+      <DependentUpon>Holmio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Indio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Indio.Designer.cs">
+      <DependentUpon>Indio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Iridio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Iridio.Designer.cs">
+      <DependentUpon>Iridio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Iterbio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Iterbio.Designer.cs">
+      <DependentUpon>Iterbio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Itrio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Itrio.Designer.cs">
+      <DependentUpon>Itrio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Kriptón.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Kriptón.Designer.cs">
+      <DependentUpon>Kriptón.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Lantano.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Lantano.Designer.cs">
+      <DependentUpon>Lantano.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Laurencio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Laurencio.Designer.cs">
+      <DependentUpon>Laurencio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Litio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Litio.Designer.cs">
+      <DependentUpon>Litio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Livermorio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Livermorio.Designer.cs">
+      <DependentUpon>Livermorio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Lutecio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Lutecio.Designer.cs">
+      <DependentUpon>Lutecio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Magnesio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Magnesio.Designer.cs">
+      <DependentUpon>Magnesio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Manganeso.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Manganeso.Designer.cs">
+      <DependentUpon>Manganeso.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Meitnerio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Meitnerio.Designer.cs">
+      <DependentUpon>Meitnerio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Mendelevio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mendelevio.Designer.cs">
+      <DependentUpon>Mendelevio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Mercurio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mercurio.Designer.cs">
+      <DependentUpon>Mercurio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Molibdeno.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Molibdeno.Designer.cs">
+      <DependentUpon>Molibdeno.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Moscovio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moscovio.Designer.cs">
+      <DependentUpon>Moscovio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Neodimio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Neodimio.Designer.cs">
+      <DependentUpon>Neodimio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Neptunio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Neptunio.Designer.cs">
+      <DependentUpon>Neptunio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Neón.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Neón.Designer.cs">
+      <DependentUpon>Neón.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Nihonio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nihonio.Designer.cs">
+      <DependentUpon>Nihonio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Niobio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Niobio.Designer.cs">
+      <DependentUpon>Niobio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Niquel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Niquel.Designer.cs">
+      <DependentUpon>Niquel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Nitrogeno.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nitrogeno.Designer.cs">
+      <DependentUpon>Nitrogeno.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Nobelio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nobelio.Designer.cs">
+      <DependentUpon>Nobelio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Oganesón.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Oganesón.Designer.cs">
+      <DependentUpon>Oganesón.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Oro.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Oro.Designer.cs">
+      <DependentUpon>Oro.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Osmio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Osmio.Designer.cs">
+      <DependentUpon>Osmio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Oxigeno.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Oxigeno.Designer.cs">
+      <DependentUpon>Oxigeno.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Paladio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Paladio.Designer.cs">
+      <DependentUpon>Paladio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Plata.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Plata.Designer.cs">
+      <DependentUpon>Plata.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Platino.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Platino.Designer.cs">
+      <DependentUpon>Platino.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Plomo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Plomo.Designer.cs">
+      <DependentUpon>Plomo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Plutonio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Plutonio.Designer.cs">
+      <DependentUpon>Plutonio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Polonio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Polonio.Designer.cs">
+      <DependentUpon>Polonio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Potasio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Potasio.Designer.cs">
+      <DependentUpon>Potasio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Praseodimio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Praseodimio.Designer.cs">
+      <DependentUpon>Praseodimio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Prometio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Prometio.Designer.cs">
+      <DependentUpon>Prometio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Protactinio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Protactinio.Designer.cs">
+      <DependentUpon>Protactinio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Radio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Radio.Designer.cs">
+      <DependentUpon>Radio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Radón.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Radón.Designer.cs">
+      <DependentUpon>Radón.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Renio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Renio.Designer.cs">
+      <DependentUpon>Renio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Rodio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Rodio.Designer.cs">
+      <DependentUpon>Rodio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Roentgenio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Roentgenio.Designer.cs">
+      <DependentUpon>Roentgenio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Rubidio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Rubidio.Designer.cs">
+      <DependentUpon>Rubidio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Rutenio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Rutenio.Designer.cs">
+      <DependentUpon>Rutenio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Rutherfordio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Rutherfordio.Designer.cs">
+      <DependentUpon>Rutherfordio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Samario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Samario.Designer.cs">
+      <DependentUpon>Samario.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Seaborgio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Seaborgio.Designer.cs">
+      <DependentUpon>Seaborgio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Selenio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Selenio.Designer.cs">
+      <DependentUpon>Selenio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Silicio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Silicio.Designer.cs">
+      <DependentUpon>Silicio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sodio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sodio.Designer.cs">
+      <DependentUpon>Sodio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tabla Periodica.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tabla Periodica.Designer.cs">
+      <DependentUpon>Tabla Periodica.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Talio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Talio.Designer.cs">
+      <DependentUpon>Talio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tantalio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tantalio.Designer.cs">
+      <DependentUpon>Tantalio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tecnecio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tecnecio.Designer.cs">
+      <DependentUpon>Tecnecio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Telurio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Telurio.Designer.cs">
+      <DependentUpon>Telurio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Teneso.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Teneso.Designer.cs">
+      <DependentUpon>Teneso.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Terbio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Terbio.Designer.cs">
+      <DependentUpon>Terbio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Titanio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Titanio.Designer.cs">
+      <DependentUpon>Titanio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="To Do List.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="To Do List.Designer.cs">
+      <DependentUpon>To Do List.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Torio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Torio.Designer.cs">
+      <DependentUpon>Torio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Totito.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Totito.Designer.cs">
+      <DependentUpon>Totito.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Totito_Plyr1vsCPU.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Totito_Plyr1vsCPU.Designer.cs">
+      <DependentUpon>Totito_Plyr1vsCPU.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Totito_Plyr1vsPlyr2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Totito_Plyr1vsPlyr2.Designer.cs">
+      <DependentUpon>Totito_Plyr1vsPlyr2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tulio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tulio.Designer.cs">
+      <DependentUpon>Tulio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Uranio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Uranio.Designer.cs">
+      <DependentUpon>Uranio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Vanadio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Vanadio.Designer.cs">
+      <DependentUpon>Vanadio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Wolframio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Wolframio.Designer.cs">
+      <DependentUpon>Wolframio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Xenón.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Xenón.Designer.cs">
+      <DependentUpon>Xenón.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Yodo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Yodo.Designer.cs">
+      <DependentUpon>Yodo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Zinc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Zinc.Designer.cs">
+      <DependentUpon>Zinc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Zirconio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Zirconio.Designer.cs">
+      <DependentUpon>Zirconio.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Actinio.resx">
+      <DependentUpon>Actinio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Aluminio.resx">
+      <DependentUpon>Aluminio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Americio.resx">
+      <DependentUpon>Americio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Antimonio.resx">
+      <DependentUpon>Antimonio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Argón.resx">
+      <DependentUpon>Argón.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Arsénico.resx">
+      <DependentUpon>Arsénico.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Astato.resx">
+      <DependentUpon>Astato.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Azufre.resx">
+      <DependentUpon>Azufre.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Bario.resx">
+      <DependentUpon>Bario.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Berilio.resx">
+      <DependentUpon>Berilio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Berkelio.resx">
+      <DependentUpon>Berkelio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Bismuto.resx">
+      <DependentUpon>Bismuto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Bohrio.resx">
+      <DependentUpon>Bohrio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Boro.resx">
+      <DependentUpon>Boro.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Bromo.resx">
+      <DependentUpon>Bromo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cadmio.resx">
+      <DependentUpon>Cadmio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Calcio.resx">
+      <DependentUpon>Calcio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Calculadora.resx">
+      <DependentUpon>Calculadora.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Californio.resx">
+      <DependentUpon>Californio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Carbono.resx">
+      <DependentUpon>Carbono.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cerio.resx">
+      <DependentUpon>Cerio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cesio.resx">
+      <DependentUpon>Cesio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cloro.resx">
+      <DependentUpon>Cloro.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cobalto.resx">
+      <DependentUpon>Cobalto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cobre.resx">
+      <DependentUpon>Cobre.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Copernicio.resx">
+      <DependentUpon>Copernicio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Creditos.resx">
+      <DependentUpon>Creditos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cromo.resx">
+      <DependentUpon>Cromo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Curio.resx">
+      <DependentUpon>Curio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Damstadtio.resx">
+      <DependentUpon>Damstadtio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Disprosio.resx">
+      <DependentUpon>Disprosio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dubnio.resx">
+      <DependentUpon>Dubnio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Editor_De_Texto.resx">
+      <DependentUpon>Editor_De_Texto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Einstenio.resx">
+      <DependentUpon>Einstenio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Erbio.resx">
+      <DependentUpon>Erbio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Escandio.resx">
+      <DependentUpon>Escandio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Estaño.resx">
+      <DependentUpon>Estaño.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Estroncio.resx">
+      <DependentUpon>Estroncio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Europio.resx">
+      <DependentUpon>Europio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Fermio.resx">
+      <DependentUpon>Fermio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Flerovio.resx">
+      <DependentUpon>Flerovio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Flúor.resx">
+      <DependentUpon>Flúor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Fosforo.resx">
+      <DependentUpon>Fosforo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Francio.resx">
+      <DependentUpon>Francio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Gadolinio.resx">
+      <DependentUpon>Gadolinio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Galio.resx">
+      <DependentUpon>Galio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Germanio.resx">
+      <DependentUpon>Germanio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Hafnio.resx">
+      <DependentUpon>Hafnio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Hassio.resx">
+      <DependentUpon>Hassio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Helio.resx">
+      <DependentUpon>Helio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Hidrogeno.resx">
+      <DependentUpon>Hidrogeno.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Hierro.resx">
+      <DependentUpon>Hierro.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Holmio.resx">
+      <DependentUpon>Holmio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Indio.resx">
+      <DependentUpon>Indio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Iridio.resx">
+      <DependentUpon>Iridio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Iterbio.resx">
+      <DependentUpon>Iterbio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Itrio.resx">
+      <DependentUpon>Itrio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Kriptón.resx">
+      <DependentUpon>Kriptón.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Lantano.resx">
+      <DependentUpon>Lantano.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Laurencio.resx">
+      <DependentUpon>Laurencio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Litio.resx">
+      <DependentUpon>Litio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Livermorio.resx">
+      <DependentUpon>Livermorio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Lutecio.resx">
+      <DependentUpon>Lutecio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Magnesio.resx">
+      <DependentUpon>Magnesio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Manganeso.resx">
+      <DependentUpon>Manganeso.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Meitnerio.resx">
+      <DependentUpon>Meitnerio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Mendelevio.resx">
+      <DependentUpon>Mendelevio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Mercurio.resx">
+      <DependentUpon>Mercurio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Molibdeno.resx">
+      <DependentUpon>Molibdeno.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moscovio.resx">
+      <DependentUpon>Moscovio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Neodimio.resx">
+      <DependentUpon>Neodimio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Neptunio.resx">
+      <DependentUpon>Neptunio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Neón.resx">
+      <DependentUpon>Neón.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nihonio.resx">
+      <DependentUpon>Nihonio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Niobio.resx">
+      <DependentUpon>Niobio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Niquel.resx">
+      <DependentUpon>Niquel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nitrogeno.resx">
+      <DependentUpon>Nitrogeno.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nobelio.resx">
+      <DependentUpon>Nobelio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Oganesón.resx">
+      <DependentUpon>Oganesón.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Oro.resx">
+      <DependentUpon>Oro.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Osmio.resx">
+      <DependentUpon>Osmio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Oxigeno.resx">
+      <DependentUpon>Oxigeno.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Paladio.resx">
+      <DependentUpon>Paladio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Plata.resx">
+      <DependentUpon>Plata.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Platino.resx">
+      <DependentUpon>Platino.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Plomo.resx">
+      <DependentUpon>Plomo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Plutonio.resx">
+      <DependentUpon>Plutonio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Polonio.resx">
+      <DependentUpon>Polonio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Potasio.resx">
+      <DependentUpon>Potasio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Praseodimio.resx">
+      <DependentUpon>Praseodimio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Prometio.resx">
+      <DependentUpon>Prometio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Protactinio.resx">
+      <DependentUpon>Protactinio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Radio.resx">
+      <DependentUpon>Radio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Radón.resx">
+      <DependentUpon>Radón.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Renio.resx">
+      <DependentUpon>Renio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rodio.resx">
+      <DependentUpon>Rodio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Roentgenio.resx">
+      <DependentUpon>Roentgenio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rubidio.resx">
+      <DependentUpon>Rubidio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rutenio.resx">
+      <DependentUpon>Rutenio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rutherfordio.resx">
+      <DependentUpon>Rutherfordio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Samario.resx">
+      <DependentUpon>Samario.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Seaborgio.resx">
+      <DependentUpon>Seaborgio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Selenio.resx">
+      <DependentUpon>Selenio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Silicio.resx">
+      <DependentUpon>Silicio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sodio.resx">
+      <DependentUpon>Sodio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tabla Periodica.resx">
+      <DependentUpon>Tabla Periodica.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Talio.resx">
+      <DependentUpon>Talio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tantalio.resx">
+      <DependentUpon>Tantalio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tecnecio.resx">
+      <DependentUpon>Tecnecio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Telurio.resx">
+      <DependentUpon>Telurio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Teneso.resx">
+      <DependentUpon>Teneso.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Terbio.resx">
+      <DependentUpon>Terbio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Titanio.resx">
+      <DependentUpon>Titanio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="To Do List.resx">
+      <DependentUpon>To Do List.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Torio.resx">
+      <DependentUpon>Torio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Totito.resx">
+      <DependentUpon>Totito.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Totito_Plyr1vsCPU.resx">
+      <DependentUpon>Totito_Plyr1vsCPU.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Totito_Plyr1vsPlyr2.resx">
+      <DependentUpon>Totito_Plyr1vsPlyr2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tulio.resx">
+      <DependentUpon>Tulio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Uranio.resx">
+      <DependentUpon>Uranio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Vanadio.resx">
+      <DependentUpon>Vanadio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Wolframio.resx">
+      <DependentUpon>Wolframio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Xenón.resx">
+      <DependentUpon>Xenón.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Yodo.resx">
+      <DependentUpon>Yodo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Zinc.resx">
+      <DependentUpon>Zinc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Zirconio.resx">
+      <DependentUpon>Zirconio.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="agenda2DataSet.xsc">
+      <DependentUpon>agenda2DataSet.xsd</DependentUpon>
+    </None>
+    <None Include="agenda2DataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>agenda2DataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="agenda2DataSet.xss">
+      <DependentUpon>agenda2DataSet.xsd</DependentUpon>
+    </None>
+    <None Include="AgendaDataSet.xsc">
+      <DependentUpon>AgendaDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="AgendaDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>AgendaDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="AgendaDataSet.xss">
+      <DependentUpon>AgendaDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Captura de pantalla 2023-03-09 141839.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pexels-photo-2486168.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Sutodi Logo v2-1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\botonCerrar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\botonRestaurar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\botonMaximizar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\botonMinimizar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Sutodi Logo v2-11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Sutodi Logo v2-1-dark.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\botonMinimizar-chocolate.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\botonMaximizar-chocolate.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\botonRestaurar-chocolate.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\botonCerrar-chocolate.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\KURAMA.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SHUKAKU.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\CLAN UZUMAKI.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\CLAN UCHIHA.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\botonCerrar-ActiveCaption.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\botonCerrar-Gold.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\botonCerrar-OrangeRed.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\botonCerrar-DarkMagenta.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\botonCerrar-Lime.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\botonCerrar-Green.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\botonCerrar-LightSkyBlue.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\botonCerrar-LightSeaGreen.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\botonCerrar-Blue.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\botonCerrar-Firebrick.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-1-hidrogeno.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-2-helio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-3-litio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-4-berilio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-5-boro.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-6-carbono.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-7-nitrogeno.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-8-oxigeno.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-9-fluor.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-10-neón.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-11-sodio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-12-magnesio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-13-aluminio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-14-silicio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-15-fosforo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-16-azufre.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-17-cloro.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-18-argón.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-19-potasio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-21-escandio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-20-calcio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-24-cromo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-23-vanadio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-22-titanio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-25-manganeso.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-26-hierro.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-27-cobalto.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-28-niquel.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-29-cobre.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-30-zinc.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-33-arsenico.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-32-germanio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-31-galio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-34-selenio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-35-bromo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-36-kriptón.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-39-itrio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-38-estroncio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-37-rubidio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-37-rubidio1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-42-molibdeno.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-41-niobio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-40-zirconio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-43-tecnecio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-44-rutenio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-45-rodhio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-46-paladio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-47-plata.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-48-cadmio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-51-antimonio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-50-estaño.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-49-indio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-54-xenón.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-53-yodo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-52-telurio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-55-cesio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-56-bario.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-57-lantano.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-58-cerio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-59-praseodimio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-60-neodimio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-61-prometio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-62-samario.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-66-disprosio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-65-terbio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-64-gadolinio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-63-europio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-67-holmio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-68-erbio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-69-tulio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-70-iterbio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-71-lutecio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-72-hafnio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-73-tantalio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-74-wolframio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-75-renio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-76-osmio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-77-iridio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-78-platino.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-79-oro.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-80-mercurio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-81-talio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-82-plomo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-86-radón.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-85-astato.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-84-polonio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-83-bismuto.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-87-francio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-88-radio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-89-actinio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-90-torio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-91-protactinio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-92-uranio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-93-neptunio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-94-plutonio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.7.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.7.2 %28x86 y x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="agenda.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="agenda2.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="agenda2_log.ldf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <DependentUpon>agenda2.mdf</DependentUpon>
+    </Content>
+    <Content Include="agenda_log.ldf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <DependentUpon>agenda.mdf</DependentUpon>
+    </Content>
+    <None Include="Resources\84340.png" />
+    <None Include="Resources\png-transparent-computer-icons-symbol-cut-copy-and-paste-symbol-miscellaneous-text-multiple-thumbnail.png" />
+    <None Include="Resources\png-transparent-cut-copy-and-paste-copying-computer-icons-clipboard-cut-angle-window-clipboard.png" />
+    <None Include="Resources\Sutodi-Logo-v2-1-1.ico" />
+    <None Include="Resources\icono-118-oganesón.png" />
+    <None Include="Resources\icono-117-teneso.png" />
+    <None Include="Resources\icono-116-livermorio.png" />
+    <None Include="Resources\icono-115-moscovio.png" />
+    <None Include="Resources\icono-114-flerovio.png" />
+    <None Include="Resources\icono-113-nihonio.png" />
+    <None Include="Resources\icono-112-copernicio.png" />
+    <None Include="Resources\icono-111-roentgenio.png" />
+    <None Include="Resources\icono-110-darsmtadtio.png" />
+    <None Include="Resources\icono-109-meitnerio.png" />
+    <None Include="Resources\icono-108-hassio.png" />
+    <None Include="Resources\icono-107-bohrio.png" />
+    <None Include="Resources\icono-106-seaborgio.png" />
+    <None Include="Resources\icono-105-dubnio.png" />
+    <None Include="Resources\icono-104-rutherfordio.png" />
+    <None Include="Resources\icono-103-laurencio.png" />
+    <None Include="Resources\icono-102-nobelio.png" />
+    <None Include="Resources\icono-101-mendelevio.png" />
+    <None Include="Resources\icono-100-fermio.png" />
+    <None Include="Resources\icono-99-einstenio.png" />
+    <None Include="Resources\icono-98-californio.png" />
+    <None Include="Resources\icono-97-berkelio.png" />
+    <None Include="Resources\icono-96-curio.png" />
+    <None Include="Resources\icono-95-americio.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
